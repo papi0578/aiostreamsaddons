@@ -1,0 +1,9 @@
+{
+  "id": "jackett_custom",
+  "name": "Jackett Custom",
+  "type": "torrent",
+  "host": "localhost",
+  "port": 9117,
+  "api_key": "fntp9cxe9a8f6t6djg69z9e8wmf1edjp",
+  "enabled": true
+}
